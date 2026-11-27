@@ -1,1 +1,0 @@
-# cuda-occupancy-block-tuning-evaluation-2
